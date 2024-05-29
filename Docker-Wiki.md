@@ -161,3 +161,16 @@ Dit commando geeft een overzicht van alle actieve containers, inclusief hun ID, 
 Dit commando geeft een lijst van alle lokaal opgeslagen Docker-images. Het toont de repository-naam, tag, image ID, en de tijd sinds het image is gemaakt. Dit is handig om te zien welke images beschikbaar zijn om containers van te maken of om te beheren (bijvoorbeeld te verwijderen met docker rmi).
 
 Met deze basiscommando's kun je de belangrijkste taken uitvoeren in Docker, zoals het starten van containers, het bouwen van images, en het beheren van containers en images.
+
+## Docker Compose?
+
+Docker Compose is een tool waarmee je multi-container Docker-applicaties kunt definiëren en beheren met behulp van een YAML-bestand. Dit bestand beschrijft de configuratie van alle services die deel uitmaken van je applicatie, zoals webservers, databases, en applicatieservers.
+
+### Voordelen van Docker Compose
+
+* Eenvoudige configuratie: Alle services worden in één bestand gedefinieerd.
+* Efficiënt beheer: Start, stop en beheer meerdere containers met één commando.
+* Herhaalbare omgevingen: Gemakkelijk te repliceren op verschillende machines.
+* Schaalbaarheid: Services kunnen eenvoudig worden opgeschaald of afgeschaald.
+
+Met Docker Compose kun je eenvoudig complexe applicaties beheren en uitvoeren, waardoor het ideaal is voor ontwikkeling en productieomgevingen. 
