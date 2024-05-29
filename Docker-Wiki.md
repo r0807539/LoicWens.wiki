@@ -1,24 +1,24 @@
-Wat is Docker en waarom wordt het gebruikt?
+# Wat is Docker en waarom wordt het gebruikt?
 
 Docker is een open source platform dat het gemakkelijk maakt om applicaties te ontwikkelen, te distribueren en uit te voeren via containers. Een container is een geïsoleerde omgeving die alle componenten bevat die nodig zijn om uw toepassing uit te voeren, inclusief code, runtime, libraries en afhankelijkheden, zodat uw toepassing consistent wordt uitgevoerd in elke omgeving, inclusief ontwikkelingsmachines, testomgevingen en productieomgevingen.
 
-Voordelen van Docker:
+## Voordelen van Docker:
 
     Consistentie: Containers zorgen ervoor dat uw software altijd op dezelfde manier werkt, ongeacht uw omgeving.
-    Efficiëntie: Containers zijn lichter dan traditionele virtuele machines.
-    Schaalbaarheid: Docker maakt het eenvoudig om uw applicatie uit te breiden en meerdere instanties uit te voeren.
-    Portabiliteit: containertoepassingen kunnen gemakkelijk tussen verschillende omgevingen worden verplaatst.
+*     Efficiëntie: Containers zijn lichter dan traditionele virtuele machines.
+*     Schaalbaarheid: Docker maakt het eenvoudig om uw applicatie uit te breiden en meerdere instanties uit te voeren.
+*     Portabiliteit: containertoepassingen kunnen gemakkelijk tussen verschillende omgevingen worden verplaatst.
 
-Belangrijkste concepten van Docker
+## Belangrijkste concepten van Docker
 
 1. Container
-Containers zijn de kern van Docker. Vervang uw applicatie en al zijn afhankelijkheden in één unit die overal consistent kan worden uitgevoerd.
+1. Containers zijn de kern van Docker. Vervang uw applicatie en al zijn afhankelijkheden in één unit die overal consistent kan worden uitgevoerd.
 
-2. Image
-Een Docker-image is een sjabloon die een reeks instructies bevat voor het maken van een container. De image bevat alles wat u nodig hebt om uw toepassing uit te voeren, inclusief code, runtime, bibliotheken en instellingen.
+1. Image
+1. Een Docker-image is een sjabloon die een reeks instructies bevat voor het maken van een container. De image bevat alles wat u nodig hebt om uw toepassing uit te voeren, inclusief code, runtime, bibliotheken en instellingen.
 
-3. Dockerfile
-Een Dockerfile is een tekstbestand dat een set instructies bevat die een Docker-image definiëren. Dit zal in fasen uitleggen hoe het beeld zal worden opgebouwd. Een eenvoudig voorbeeld van een Dockerfile ziet er zo uit:
+1. Dockerfile
+1. Een Dockerfile is een tekstbestand dat een set instructies bevat die een Docker-image definiëren. Dit zal in fasen uitleggen hoe het beeld zal worden opgebouwd. Een eenvoudig voorbeeld van een Dockerfile ziet er zo uit:
 
 
 Gebruik #Basimage
