@@ -148,7 +148,7 @@ Als je problemen ondervindt bij het installatieproces, zijn er verschillende bro
 
 Dit commando wordt gebruikt om een nieuwe container te starten. Het zoekt naar de opgegeven image lokaal, en als deze niet gevonden wordt, downloadt het de image van Docker Hub. Je kunt verschillende opties toevoegen om de container te configureren, zoals poortbindingen, volumes, en omgevingsvariabelen.
 
-`docker build:`
+`docker build`
 
 Dit commando bouwt een Docker-image op basis van de instructies in een Dockerfile. Het bouwproces leest de Dockerfile en voert de daarin beschreven stappen uit om een image te maken. De -t optie kan gebruikt worden om de image een naam en tag te geven.
 
