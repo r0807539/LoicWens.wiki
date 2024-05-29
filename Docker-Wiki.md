@@ -4,7 +4,7 @@ Docker is een open source platform dat het gemakkelijk maakt om applicaties te o
 
 ## Voordelen van Docker:
 
-    Consistentie: Containers zorgen ervoor dat uw software altijd op dezelfde manier werkt, ongeacht uw omgeving.
+*     Consistentie: Containers zorgen ervoor dat uw software altijd op dezelfde manier werkt, ongeacht uw omgeving.
 *     Efficiëntie: Containers zijn lichter dan traditionele virtuele machines.
 *     Schaalbaarheid: Docker maakt het eenvoudig om uw applicatie uit te breiden en meerdere instanties uit te voeren.
 *     Portabiliteit: containertoepassingen kunnen gemakkelijk tussen verschillende omgevingen worden verplaatst.
@@ -12,32 +12,36 @@ Docker is een open source platform dat het gemakkelijk maakt om applicaties te o
 ## Belangrijkste concepten van Docker
 
 1. Container
-1. Containers zijn de kern van Docker. Vervang uw applicatie en al zijn afhankelijkheden in één unit die overal consistent kan worden uitgevoerd.
+ 
+      Containers zijn de kern van Docker. Vervang uw applicatie en al zijn afhankelijkheden in één unit die overal consistent kan worden uitgevoerd.
 
 1. Image
-1. Een Docker-image is een sjabloon die een reeks instructies bevat voor het maken van een container. De image bevat alles wat u nodig hebt om uw toepassing uit te voeren, inclusief code, runtime, bibliotheken en instellingen.
+
+      Een Docker-image is een sjabloon die een reeks instructies bevat voor het maken van een container. De image bevat alles wat u nodig hebt om uw toepassing uit te voeren, inclusief code, runtime, bibliotheken en instellingen.
 
 1. Dockerfile
-1. Een Dockerfile is een tekstbestand dat een set instructies bevat die een Docker-image definiëren. Dit zal in fasen uitleggen hoe het beeld zal worden opgebouwd. Een eenvoudig voorbeeld van een Dockerfile ziet er zo uit:
 
 
-Gebruik #Basimage
-Van Ubuntu: Laatste
+      Een Dockerfile is een tekstbestand dat een set instructies bevat die een Docker-image definiëren. Dit zal in fasen uitleggen hoe het beeld zal worden opgebouwd. Een eenvoudig voorbeeld van een Dockerfile ziet er zo uit:
 
-# Auteur informatie
-Label Maintainer ="jouwnaam@voorbeeld.com "
 
-# Stel de werkmap in
-Werkmap / Apps
+`Gebruik #Basimage`
+`Van Ubuntu: Laatste`
 
-# Kopieer een bestand naar een container
-Kopieer dat / App
+`# Auteur informatie`
+`Label Maintainer ="jouwnaam@voorbeeld.com "`
 
-# Installeer het vereiste pakket
-Apt-get update & & apt-get install-y uitvoeren python3
+`# Stel de werkmap in`
+`Werkmap / Apps`
 
-# Definieer het commando dat moet worden uitgevoerd wanneer de container wordt gestart
-Ik heb het volgende geschreven: app.py "].
+`# Kopieer een bestand naar een container`
+`Kopieer dat / App`
+
+`# Installeer het vereiste pakket`
+`Apt-get update & & apt-get install-y uitvoeren python3`
+
+`# Definieer het commando dat moet worden uitgevoerd wanneer de container wordt gestart`
+`Ik heb het volgende geschreven: app.py "].`
 
 4. Docker Hub
 
