@@ -3,7 +3,7 @@ Hieronder vind je instructies voor het installeren van Docker op Windows, macOS 
 
 ## Docker installeren op Windows
 
-Stappen:
+### Stappen:
 
 1. Download Docker Desktop voor Windows van de officiële [Docker-website](https://www.docker.com/).
 1. Voer het gedownloade installatieprogramma uit.
