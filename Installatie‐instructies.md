@@ -41,7 +41,7 @@ Je zou de versie van Docker moeten zien die is geïnstalleerd.
 
 ### Stappen:
         
-1. Update je pakketindex:
+ Update je pakketindex:
 
 
 
