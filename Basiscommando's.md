@@ -1,4 +1,4 @@
-# Basiscommando's
+Enkele basiscommando's voor Docker zijn:
 
 `docker run`
 
