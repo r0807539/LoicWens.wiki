@@ -14,6 +14,6 @@ Dit commando geeft een overzicht van alle actieve containers, inclusief hun ID, 
 
 `docker images`
 
-Dit commando geeft een lijst van alle lokaal opgeslagen Docker-images. Het toont de repository-naam, tag, image ID, en de tijd sinds het image is gemaakt. Dit is handig om te zien welke images beschikbaar zijn om containers van te maken of om te beheren (bijvoorbeeld te verwijderen met docker rmi).
+Dit commando geeft een lijst van alle lokaal opgeslagen Docker-images. Het toont de repository-naam, tag, image ID, en de tijd sinds het image is gemaakt. Dit is handig om te zien welke images beschikbaar zijn om containers van te maken of om te beheren.
 
 Met deze basiscommando's kun je de belangrijkste taken uitvoeren in Docker, zoals het starten van containers, het bouwen van images, en het beheren van containers en images.
