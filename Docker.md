@@ -47,6 +47,8 @@ Docker is een open source platform dat het gemakkelijk maakt om applicaties te o
 
 Docker Hub is een cloudgebaseerde opslagplaats voor Docker-images. Hierdoor kunnen ontwikkelaars images delen, distribueren en beheren. U kunt uw eigen image uploaden naar Docker Hub of de image downloaden van andere gebruikers en gebruiken in uw eigen project. Dit is een soort GitHub voor Docker images.
 
+## Samenvatting
+
 Samengevat biedt Docker een gestroomlijnde en efficiënte manier om applicaties te bouwen, testen en implementeren in een consistente, geïsoleerde omgeving. Belangrijke concepten zoals containers, images, Dockerfiles en Docker Hub spelen allemaal een belangrijke rol in het Docker-ecosysteem, zodat u kunt profiteren van containerisatie.
 
 
