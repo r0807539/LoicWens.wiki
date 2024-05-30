@@ -11,15 +11,15 @@ Docker is een open source platform dat het gemakkelijk maakt om applicaties te o
 
 ## Belangrijkste concepten van Docker
 
-1. Container
+1. **Container**
  
       Containers zijn de kern van Docker. Vervang uw applicatie en al zijn afhankelijkheden in één unit die overal consistent kan worden uitgevoerd.
 
-1. Image
+1. **Image**
 
       Een Docker-image is een sjabloon die een reeks instructies bevat voor het maken van een container. De image bevat alles wat u nodig hebt om uw toepassing uit te voeren, inclusief code, runtime, bibliotheken en instellingen.
 
-1. Dockerfile
+1. **Dockerfile**
 
 
       Een Dockerfile is een tekstbestand dat een set instructies bevat die een Docker-image definiëren. Dit zal in fasen uitleggen hoe het beeld zal worden opgebouwd. Een eenvoudig voorbeeld van een Dockerfile ziet er zo uit:
@@ -43,7 +43,7 @@ Docker is een open source platform dat het gemakkelijk maakt om applicaties te o
 `# Definieer het commando dat moet worden uitgevoerd wanneer de container wordt gestart`
 `Ik heb het volgende geschreven: app.py "].`
 
-4. Docker Hub
+4. **Docker Hub**
 
 Docker Hub is een cloudgebaseerde opslagplaats voor Docker-images. Hierdoor kunnen ontwikkelaars images delen, distribueren en beheren. U kunt uw eigen image uploaden naar Docker Hub of de image downloaden van andere gebruikers en gebruiken in uw eigen project. Dit is een soort GitHub voor Docker images.
 
