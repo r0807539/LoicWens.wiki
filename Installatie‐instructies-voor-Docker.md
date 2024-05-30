@@ -1,4 +1,3 @@
-# Installatie-instructies voor Docker
 
 Hieronder vind je instructies voor het installeren van Docker op Windows, macOS en Linux.
 
