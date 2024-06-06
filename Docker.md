@@ -21,7 +21,7 @@ Docker is een open source platform dat het gemakkelijk maakt om applicaties te o
 
 1. **Dockerfile**
 
-Een Dockerfile is een tekstbestand met een reeks instructies die worden gebruikt om een Docker-image te bouwen. Deze instructies specificeren de stappen die nodig zijn om de software en de bijbehorende afhankelijkheden te installeren, configureren en te draaien binnen een container.
+      Een Dockerfile is een tekstbestand met een reeks instructies die worden gebruikt om een Docker-image te bouwen. Deze instructies specificeren de stappen die nodig zijn om de software en de bijbehorende afhankelijkheden te installeren, configureren en te draaien binnen een container.
 
 4. **Docker Hub**
 
