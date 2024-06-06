@@ -21,28 +21,6 @@ Docker is een open source platform dat het gemakkelijk maakt om applicaties te o
 
 1. **Dockerfile**
 
-
-      Een Dockerfile is een tekstbestand dat een set instructies bevat die een Docker-image definiëren. Dit zal in fasen uitleggen hoe het beeld zal worden opgebouwd. Een eenvoudig voorbeeld van een Dockerfile ziet er zo uit:
-
-
-`Gebruik #Basimage`
-`Van Ubuntu: Laatste`
-
-`# Auteur informatie`
-`Label Maintainer ="jouwnaam@voorbeeld.com "`
-
-`# Stel de werkmap in`
-`Werkmap / Apps`
-
-`# Kopieer een bestand naar een container`
-`Kopieer dat / App`
-
-`# Installeer het vereiste pakket`
-`Apt-get update & & apt-get install-y uitvoeren python3`
-
-`# Definieer het commando dat moet worden uitgevoerd wanneer de container wordt gestart`
-`Ik heb het volgende geschreven: app.py "].`
-
 4. **Docker Hub**
 
 Docker Hub is een cloudgebaseerde opslagplaats voor Docker-images. Hierdoor kunnen ontwikkelaars images delen, distribueren en beheren. Je jan je eigen image uploaden naar Docker Hub of de image downloaden van andere gebruikers en gebruiken in je eigen project. Dit is een soort GitHub voor Docker images.
